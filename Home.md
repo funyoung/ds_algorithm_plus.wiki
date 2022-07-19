@@ -1,1 +1,2 @@
-Welcome to the ds_algorithm_plus wiki!
+欢迎[黛码之旅](wiki/黛码如风)，程序员快乐！
+

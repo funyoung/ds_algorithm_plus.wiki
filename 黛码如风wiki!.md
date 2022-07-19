@@ -1,5 +1,3 @@
-黛码如风wiki!
-
 黛码如风，只是bug难懂，难舍心痛，只是独见你，在数据结构和算法中，放纵。
 
 本站以coursera上北大的"[高级数据结构和算法](https://www.coursera.org/learn/gaoji-shuju-jiegou)"课程为基准提纲，记录组织个人学习知识脉络，意欲架构一个有机知识网。
